@@ -18,6 +18,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [Dust](https://dust.tt/) Prompt engineering, re-imagined🔥
 - [Prompts AI](https://github.com/sevazhidkov/prompts-ai) Prompts AI is an advanced GPT-3 playground.
 - [Declarai](https://github.com/vendi-ai/declarai) Declarai turns your Python code into LLM tasks, utilizing python's native syntax, like type hints and docstrings, to instruct an AI model on what to do.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## LLM Products
 
